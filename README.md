@@ -79,6 +79,8 @@ pictures in `docs/`.
 
 Code: MIT — see [LICENSE](LICENSE). The words and phrases are covered by the same licence.
 
+Found a problem? [Open an issue](https://github.com/duntik/tizen_game_doodle/issues/new/choose) — please include your TV model and app version.
+
 ---
 
 ## Русский
@@ -146,3 +148,5 @@ IP компьютера, с которого ставите, перезагру�
 ### Лицензия
 
 Код — MIT, см. [LICENSE](LICENSE). Слова и фразы — под той же лицензией.
+
+Нашли проблему? [Откройте issue](https://github.com/duntik/tizen_game_doodle/issues/new/choose) — укажите, пожалуйста, модель телевизора и версию приложения.
